@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #051328;
+  --color-navy-900: #071D3B;
+  --color-navy-800: #0D2952;
+  --color-navy-700: #173A6B;
+
+  --color-gold-600: #9E7324;
+  --color-gold-500: #B88933;
+  --color-gold-400: #C99D47;
+  --color-gold-300: #DFBA68;
+
+  --color-stone-50: #F9F8F5;
+  --color-stone-100: #F2EFE9;
+  --color-stone-200: #E5E1D8;
+  --color-stone-300: #D4CFC3;
+
+  --color-ink-muted: #4C5B6E;
+  --color-ink-subtle: #6D7B8D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F9F8F5;
+    color: #071D3B;
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-variant-numeric: lining-nums;
+    letter-spacing: -0.025em;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-variant-numeric: lining-nums;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-underline {
+  position: relative;
+}
+
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1.5px;
+  background-color: #C99D47;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms ease;
+}
+
+.nav-underline:hover::after,
+.nav-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.bg-editorial-dots {
+  background-image: radial-gradient(rgba(7, 29, 59, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-navy-atelier {
+  background-color: #061830;
+  background-image:
+    radial-gradient(ellipse 65% 45% at 80% 0%, rgba(201, 157, 71, 0.14), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 10% 100%, rgba(23, 58, 107, 0.55), transparent 70%);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.marquee-edge-mask {
+  mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+}
+
+@keyframes beam-spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes sheen-sweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes flow-dash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.gold-border-beam {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.gold-border-beam > * {
+  position: relative;
+  z-index: 1;
+}
+
+.gold-border-beam::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  left: 50%;
+  width: 185%;
+  aspect-ratio: 1 / 1;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 245deg,
+    rgba(184, 137, 51, 0.25) 280deg,
+    rgba(223, 186, 104, 0.85) 325deg,
+    rgba(255, 241, 204, 1) 348deg,
+    transparent 360deg
+  );
+  animation: beam-spin 5.5s linear infinite;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.animate-sheen {
+  animation: sheen-sweep 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-flow-dash {
+  animation: flow-dash 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .gold-border-beam::before,
+  .animate-sheen,
+  .animate-flow-dash {
+    animation: none;
+  }
+}
+
