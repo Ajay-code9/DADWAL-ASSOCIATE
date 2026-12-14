@@ -289,10 +289,21 @@ export function AboutAndLeadership() {
             <blockquote className="mt-4 font-display text-3xl leading-snug font-medium italic text-[#071D3B]">
               “{FIRM_CONTACT.directorQuote}”
             </blockquote>
-            <div className="mt-5 flex items-center gap-3">
-              <span className="h-px w-6 bg-[#B88933]" aria-hidden="true" />
-              <p className="text-sm font-semibold text-[#071D3B]">{FIRM_CONTACT.directorName}</p>
-              <span className="text-sm text-[#6D7B8D]">&middot; {FIRM_CONTACT.directorTitle}</span>
+            <div className="mt-5 flex items-center gap-4">
+              <img
+                src={FIRM_CONTACT.directorPhoto}
+                alt={FIRM_CONTACT.directorName}
+                className="h-14 w-14 shrink-0 rounded-full border-2 border-[#C4A052]/70 object-cover object-top shadow-sm"
+              />
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="text-sm font-semibold text-[#071D3B]">{FIRM_CONTACT.directorName}</p>
+                  <span className="text-sm text-[#6D7B8D]">&middot; {FIRM_CONTACT.directorTitle}</span>
+                </div>
+                <p className="mt-0.5 text-xs leading-relaxed text-[#5B6B82]">
+                  {FIRM_CONTACT.directorHeadline}
+                </p>
+              </div>
             </div>
           </div>
 

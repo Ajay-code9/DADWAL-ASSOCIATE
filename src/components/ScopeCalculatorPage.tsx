@@ -38,11 +38,11 @@ interface QuickPlanPreset {
 const READY_PLANS: QuickPlanPreset[] = [
   {
     id: 'starter',
-    name: 'Starter',
+    name: 'Basic Accounting',
     tag: 'Small business & startups',
-    priceFrom: 'From AED 1,400 / mo',
-    bestFor: 'Up to 100 invoices & entries a month',
-    includes: 'Monthly bookkeeping, bank reconciliation, and clean monthly P&L.',
+    priceFrom: 'From AED 500 / mo',
+    bestFor: 'Up to 50 transactions per month',
+    includes: 'Up to 50 transactions; one bank reconciliation; basic P&L; AR/AP tracking.',
     config: {
       cadence: 'monthly',
       volumeBand: 'up_to_100',
@@ -54,11 +54,11 @@ const READY_PLANS: QuickPlanPreset[] = [
   },
   {
     id: 'growth',
-    name: 'Growth',
+    name: 'Standard Accounting',
     tag: 'Most common · SMEs & trading',
-    priceFrom: 'From AED 3,050 / mo',
-    bestFor: '101 – 350 invoices & entries a month',
-    includes: 'Monthly books, VAT return filing, AP/AR tracking, and Corporate Tax support.',
+    priceFrom: 'From AED 850 / mo',
+    bestFor: 'Up to 150 transactions per month',
+    includes: 'Up to 150 transactions; up to 2 bank accounts; monthly P&L and Balance Sheet; AR/AP ageing; accounting reports.',
     config: {
       cadence: 'monthly',
       volumeBand: '101_to_350',
@@ -70,11 +70,11 @@ const READY_PLANS: QuickPlanPreset[] = [
   },
   {
     id: 'full',
-    name: 'Full Finance',
+    name: 'Complete Accounting',
     tag: 'Growing & multi-branch teams',
-    priceFrom: 'From AED 5,450 / mo',
-    bestFor: '350+ invoices & entries a month',
-    includes: 'Complete outsourced accounts, VAT, staff payroll/WPS, and monthly MIS.',
+    priceFrom: 'From AED 1,250 / mo',
+    bestFor: 'Up to 250 transactions per month',
+    includes: 'Up to 250 transactions; bank reconciliation; MIS; inventory reconciliation; cash flow; payroll/WPS up to 5 employees.',
     config: {
       cadence: 'monthly',
       volumeBand: '351_plus',

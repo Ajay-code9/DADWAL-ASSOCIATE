@@ -5,6 +5,7 @@ import { PracticeAreas } from './components/PracticeAreas';
 import { DigitalFinanceBand } from './components/DigitalFinanceBand';
 import { ProcessAndIndustries } from './components/ProcessAndIndustries';
 import { PlanningDesk } from './components/PlanningDesk';
+import { PricingSection } from './components/PricingSection';
 import { AboutAndLeadership } from './components/AboutAndLeadership';
 import { InsightsPreviewBand } from './components/InsightsPreviewBand';
 import { InsightsHubPage } from './components/InsightsHubPage';
@@ -336,6 +337,7 @@ export default function App() {
             <DigitalFinanceBand onSelectConsultation={handleSelectConsultation} />
             <ProcessAndIndustries onSelectConsultation={handleSelectConsultation} />
             <PlanningDesk onSelectConsultation={handleSelectConsultation} />
+            <PricingSection onSelectConsultation={handleSelectConsultation} />
             <AboutAndLeadership />
             <InsightsPreviewBand
               onNavigateInsightsHub={handleNavigateInsightsHub}

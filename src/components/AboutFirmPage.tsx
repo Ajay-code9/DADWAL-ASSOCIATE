@@ -393,10 +393,22 @@ export function AboutFirmPage({
               <blockquote className="mt-4 font-display text-2xl leading-snug font-semibold text-white sm:text-3xl">
                 “{FIRM_CONTACT.directorQuote}”
               </blockquote>
-              <p className="mt-4 text-sm font-semibold text-white">
-                {FIRM_CONTACT.directorName}{' '}
-                <span className="font-normal text-[#DFBA68]">· {FIRM_CONTACT.directorTitle}</span>
-              </p>
+              <div className="mt-5 flex items-center gap-4">
+                <img
+                  src={FIRM_CONTACT.directorPhoto}
+                  alt={FIRM_CONTACT.directorName}
+                  className="h-14 w-14 shrink-0 rounded-full border-2 border-[#DFBA68]/80 object-cover object-top"
+                />
+                <div>
+                  <p className="text-sm font-semibold text-white">
+                    {FIRM_CONTACT.directorName}{' '}
+                    <span className="font-normal text-[#DFBA68]">· {FIRM_CONTACT.directorTitle}</span>
+                  </p>
+                  <p className="mt-0.5 text-xs leading-relaxed text-white/75">
+                    {FIRM_CONTACT.directorHeadline}
+                  </p>
+                </div>
+              </div>
 
               <div className="mt-6 flex flex-wrap gap-3">
                 <a

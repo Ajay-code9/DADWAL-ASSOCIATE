@@ -5,14 +5,18 @@ import advisoryVisualImg from '../assets/images/service_advisory_visual_17968041
 import ledgerSculptureImg from '../assets/images/dadwal_ledger_sculpture_1796815201550.webp';
 import einvoicePrismImg from '../assets/images/dadwal_einvoice_prism_1796815202081.webp';
 import corporateSealImg from '../assets/images/dadwal_corporate_seal_1796815203305.webp';
+import directorAvatarImg from '../assets/images/ajay_dadwal_director.webp';
 
 export const FIRM_CONTACT = {
   brandName: 'DADWAL & ASSOCIATE',
   descriptor: 'Accounting · Bookkeeping · Compliance',
   tagline: 'Empowering Business Growth Through Digital Finance.',
   slogan: 'Accurate Records · Compliant Business · Sustainable Growth',
-  directorName: 'Ajay Kr. Dadwal',
+  directorName: 'AJAY Kr. DADWAL',
   directorTitle: 'Director',
+  directorHeadline:
+    'Senior Finance Professional | 15+ Years | SAP FICO | QuickBooks | Tally ERP | UAE VAT & Corporate Tax | Financial Reporting | Cost Control',
+  directorPhoto: directorAvatarImg,
   directorQuote: 'Your trust. Our commitment. Let’s grow together.',
   phoneDisplay: '+971 54 761 8820',
   phoneHref: 'tel:+971547618820',
